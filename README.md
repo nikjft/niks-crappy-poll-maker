@@ -31,7 +31,7 @@ npm test
 
 Cloudflare Workers + D1 free tier includes 100k requests/day, 5M D1 reads/day, 100k D1 writes/day, and custom domains like `polls.nik.me`.
 
-1. Install Wrangler (requires Node 22+ or run via `npx wrangler` on Node 22+):
+1. Authenticate Wrangler (uses pinned `wrangler@3` so Node 18+ works out of the box):
    ```bash
    npx wrangler login
    ```
