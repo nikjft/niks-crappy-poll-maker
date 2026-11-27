@@ -1,0 +1,15 @@
+{
+  "name": "niks-crappy-poll-maker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Super quick & dirty mobile-first polls, inspired by iMessage Polls.",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
